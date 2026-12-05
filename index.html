@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ХНУРЕ - Лабораторна робота №2</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero {
+      background-color: #bae6fd;
+      text-align: center;
+      padding: 18px 16px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Харківський національний університет радіоелектроніки</h1>
+  </header>
+
+  <nav class="top-nav">
+    <a href="#about">Про ВНЗ</a>
+    <a href="#faculties">Навчання</a>
+    <a href="#location">Розташування</a>
+    <a href="#tabs">Детальніше</a>
+  </nav>
+
+  <div class="notice">
+    <p>
+      УВАГА Ця сторінка не є офіційною сторінкою ХНУРЕ, та є лише виконанням лабораторної роботи -
+      <a href="https://nure.ua/">офіційний сайт</a>
+    </p>
+  </div>
+
+  <section id="about" class="item">
+    <h2>Про ВНЗ</h2>
+    <p>
+      Університет готує інженерів і розробників для сучасних технологічних команд.
+      Окремий акцент -
+      <span style="background-color: #fef08a; font-weight: bold;">практика з перших курсів</span>
+      та робота в лабораторіях.
+    </p>
+  </section>
+
+  <section id="faculties" class="item">
+    <h2>Навчальне середовище</h2>
+    <p id="admission-note">Приймальна комісія консультує абітурієнтів щодо вибору освітньої програми.</p>
+    <ul class="campus-list">
+      <li>Лабораторії програмування, електроніки та комп'ютерних мереж</li>
+      <li class="mark">Студентські команди, хакатони й проєктні курси</li>
+    </ul>
+  </section>
+
+  <section id="location" class="item pos-box">
+    <h2>Розташування</h2>
+    <span class="badge">пр. Науки, 14</span>
+    <p>
+      Ви можете особисто завітати до університету, оглянути головний корпус і
+      дізнатися більше про вступ та студентське життя.
+    </p>
+  </section>
+
+  <section id="tabs" class="item">
+    <h2>Детальніше</h2>
+    <div class="tabs">
+      <input type="radio" name="nure-tabs" id="t1">
+      <label for="t1">Історія</label>
+
+      <input type="radio" name="nure-tabs" id="t2" checked>
+      <label for="t2">Напрями</label>
+
+      <input type="radio" name="nure-tabs" id="t3">
+      <label for="t3">Практика</label>
+
+      <div class="panel p1">
+        <h3>Про нас</h3>
+        <p>Заснований у 1930 році в Харкові як інженерний заклад, що виріс у профільний ІТ-університет.</p>
+      </div>
+
+      <div class="panel p2">
+        <h3>Що ми пропонуємо</h3>
+        <p>Комп'ютерна інженерія, програмна інженерія, кібербезпека, автоматизація та телекомунікації.</p>
+      </div>
+
+      <div class="panel p3">
+        <h3>Що на вас чекає</h3>
+        <p>Лабораторні роботи з C++, мереж, цифрової логіки, мікроконтролерів і веброзробки.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
